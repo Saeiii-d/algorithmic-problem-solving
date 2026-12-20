@@ -1,0 +1,32 @@
+
+# Compiled files
+*.exe
+*.out
+*.o
+*.obj
+*.class
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build directories
+build/
+dist/
+cmake-build-*/
+
+# IDE and editor settings
+.vscode/
+.idea/
+.vs/
+tempCodeRunnerFile.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
